@@ -2,6 +2,7 @@ body {
     background-color: rgb(163, 240, 100);
 }
 
-.contenedor [
-backgroud-color:
-]
+.contenedor {
+    background-color: brown;
+}
+
